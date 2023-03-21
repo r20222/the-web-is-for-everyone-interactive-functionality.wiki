@@ -2,6 +2,20 @@
 
 Tijdens het analyseren van de opdracht ben ik erachter gekomen dat we deze sprint gaan leren hoe we iets kunnen toevoegen aan de api met een formulier, waarna we de toegevoegde info weer kunnen weergeven op onze web pagina. Wij gaan dat voor onze Vini Mini opdracht doen met notities plaatsen en weergeven. Hiervoor kunnen we een formulier gebruiken met method="post" om het te kunnen posten.
 
+Tijdens deze opdracht wil ik ook heel graag gaan werken aan mijn leervragen, misschien dat ze nog niet allemaal lukken, maar zou dat wel fijn vinden:
+
+Leervragen:
+
+* De komende tijd zou ik meer willen leren over node.js en het data ophalen, bijvoorbeeld hoe ik meerdere API url's kan laden in 1 pagina.
+
+* Verder zou ik meer willen oefenen met JavaScript en er meer over leren, zoals beter begrijpen hoe een for loop werkt.
+
+* Ik ben nu ook nieuwsgierig geworden naar map(), filter() en reduce().
+
+* Hoe kan ik alle ejs pagina's dynamisch laten maken?
+
+* dotenv toepassen
+
 ## Ontwerpen
 ## Bouwen
 ## Integreren
