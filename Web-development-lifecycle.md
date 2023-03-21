@@ -18,5 +18,10 @@ Leervragen:
 
 ## Ontwerpen
 ## Bouwen
+
+### NPM install error
+![image](https://user-images.githubusercontent.com/101579892/226663049-dc249342-6d90-400a-875e-b0033d3b7b6d.png)
+
+
 ## Integreren
 ## Testen
