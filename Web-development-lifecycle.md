@@ -22,6 +22,8 @@ Leervragen:
 ### NPM install error
 ![image](https://user-images.githubusercontent.com/101579892/226663049-dc249342-6d90-400a-875e-b0033d3b7b6d.png)
 
+Ik kreeg een error nadat ik in de terminal npm install had ingevoerd, dit komt omdat ik nog een package.json bestand in de root heb gezet. Hierdoor weet npm niet welke afhankelijkheden er geïnstaleerd moeten worden.
+
 
 ## Integreren
 ## Testen
