@@ -18,9 +18,15 @@ Leervragen:
 
 ## Ontwerpen
 
-Ik heb een aantal schetsen gemaakt en een snelle wireflow.
+Ik heb een aantal schetsen gemaakt en een wireflow:
+
+<img src="https://user-images.githubusercontent.com/101579892/226973223-57908535-b0ca-404c-b61a-c8b5936d0613.jpg" width="300">
+<img src="https://user-images.githubusercontent.com/101579892/226973563-824da996-459a-456c-9664-f56d67274ca6.jpg" width="300">
+<img src="https://user-images.githubusercontent.com/101579892/226973703-3cdb0734-8522-4924-aa56-a0762209d14e.jpg" width="300">
+<img src="https://user-images.githubusercontent.com/101579892/226973772-c0ee9b15-b7be-4077-a057-896109efab74.jpg" width="300">
 
 Na het schetsen heb ik een idee uitgewerkt in Figma:
+
 
 <img src="https://user-images.githubusercontent.com/101579892/226966894-e89079b2-3d75-4773-ab37-0cba41446530.png" width="300">
 
