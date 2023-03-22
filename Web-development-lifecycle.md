@@ -17,6 +17,14 @@ Leervragen:
 * dotenv toepassen
 
 ## Ontwerpen
+
+Ik heb een aantal schetsen gemaakt en een snelle wireflow.
+
+Na het schetsen heb ik een idee uitgewerkt in Figma:
+
+<img src="https://user-images.githubusercontent.com/101579892/226966894-e89079b2-3d75-4773-ab37-0cba41446530.png" width="300">
+
+
 ## Bouwen
 
 ### NPM install error
