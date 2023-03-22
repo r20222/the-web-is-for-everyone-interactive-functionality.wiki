@@ -24,6 +24,22 @@ Leervragen:
 
 Ik kreeg een error nadat ik in de terminal npm install had ingevoerd, dit komt omdat ik nog geen package.json bestand in de root heb gezet. Hierdoor weet npm niet welke afhankelijkheden er geïnstalleerd moeten worden. Ik heb een package.json aangemaakt door 'npm init' in te voeren en de stappen te doorlopen. Hierna kon ik 'npm install express ejs dotenv' doen. Ik heb de node_modules en .env in de .gitignore gezet. 
 
+### Nodemon
+
+Tijdens de les vertelde de docent over nodemon. Nodemon start automatisch opnieuw de server op als er wijzigingen zijn aangebracht in het JS bestand. Ik heb het gedownload en gebruik het nu. Ik aan de chatgpt hoe ik het kon downloaden, en dat kan als volgt:
+
+typ dit in de terminal: `npm install --save-dev nodemon`.
+Dit download nodemon.
+
+Daarna is het belangrijk om het toe te voegen in de 'package.json':
+`"scripts": {
+  "dev": "nodemon index.js"
+}
+`
+Daarna om nodemon te gaan gebruiken moet je dit typen in de terminal: `npm run dev`.
+
+
+
 
 ## Integreren
 ## Testen
