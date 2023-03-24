@@ -52,7 +52,29 @@ Daarna is het belangrijk om het toe te voegen in de 'package.json':
 `
 Daarna om nodemon te gaan gebruiken moet je dit typen in de terminal: `npm run dev`.
 
+### fetchJson
 
+Ik heb een tijdje problemen gehad met het ophalen van data uit de API. Dit kwam omdat ik eerst niet doorhad dat fetchJson uit het voorbeeld een functie was. Ik dacht dat dit gewoon JS taal was, hierdoor kreeg ik de error dat ik eerst fetchJson moest definieren. Dit heb ik daarna gedaan. Bekijk mijn volgende code:
+
+```JS
+// Maak een route voor de index
+server.get('/', (request, response) => {
+  const baseUrl = "https://api.vinimini.fdnd.nl/api/v1/"
+  const pepijnId = "notities?id=clemozv3c3eod0bunahh71sx7"
+  const url = `${baseUrl}${pepijnId}`
+
+  fetchJson(url).then((data) => {
+    response.render('index', data)
+  })
+  })
+
+// definieer de fetchJson functie
+  async function fetchJson(url) {
+    return await fetch(url)
+      .then((response) => response.json())
+      .catch((error) => error)
+  }
+```
 
 
 ## Integreren
