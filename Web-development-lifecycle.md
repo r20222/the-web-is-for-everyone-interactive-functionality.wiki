@@ -2,9 +2,19 @@
 
 Tijdens het analyseren van de opdracht ben ik erachter gekomen dat we deze sprint gaan leren hoe we iets kunnen toevoegen aan de api met een formulier, waarna we de toegevoegde info weer kunnen weergeven op onze web pagina. Wij gaan dat voor onze Vini Mini opdracht doen met notities plaatsen en weergeven. Hiervoor kunnen we een formulier gebruiken met method="post" om het te kunnen posten.
 
-Tijdens deze opdracht wil ik ook heel graag gaan werken aan mijn leervragen, misschien dat ze nog niet allemaal lukken, maar zou dat wel fijn vinden:
+### Wat is progressive enhancement?
 
-Leervragen:
+Ik vroeg aan de chatgpt of die het kon beschrijven:
+
+"Progressive enhancement is een ontwikkelingsmethode voor het bouwen van websites en applicaties waarbij de basisfuncties van de site of app eerst worden gebouwd en vervolgens stapsgewijs worden verbeterd met geavanceerde functies en ontwerpopties.
+
+Het idee is dat de website of app eerst zo wordt gebouwd dat het functioneert op alle apparaten en browsers, inclusief oudere apparaten en browsers met beperkte functionaliteit. Vervolgens worden meer geavanceerde functies toegevoegd voor gebruikers met meer moderne apparaten en browsers.
+
+Het doel van progressive enhancement is om een betere gebruikerservaring te bieden aan alle gebruikers, ongeacht welk apparaat of browser ze gebruiken, terwijl tegelijkertijd de site of app kan profiteren van de meer geavanceerde functies van moderne apparaten en browsers."
+
+
+### Leervragen
+Tijdens deze opdracht wil ik ook heel graag gaan werken aan mijn leervragen, misschien dat ze nog niet allemaal lukken, maar zou dat wel fijn vinden:
 
 * De komende tijd zou ik meer willen leren over node.js en het data ophalen, bijvoorbeeld hoe ik meerdere API url's kan laden in 1 pagina.
 
