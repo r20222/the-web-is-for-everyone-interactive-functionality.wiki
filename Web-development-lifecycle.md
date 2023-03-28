@@ -25,6 +25,18 @@ Ik heb een aantal schetsen gemaakt en een wireflow:
 <img src="https://user-images.githubusercontent.com/101579892/226973703-3cdb0734-8522-4924-aa56-a0762209d14e.jpg" width="300">
 <img src="https://user-images.githubusercontent.com/101579892/226973772-c0ee9b15-b7be-4077-a057-896109efab74.jpg" width="300">
 
+Ik heb ook 3 lagen uitegeschetst voor de progressive enhancement:
+
+Core functionality:
+<img src="https://user-images.githubusercontent.com/101579892/228292729-b99b74f9-958b-4722-9b9a-dff1172de9aa.jpg" width="300">
+
+Usable laag:
+<img src="https://user-images.githubusercontent.com/101579892/228292965-813998df-3b92-4887-b976-98f30fc2329e.jpg" width="300">
+
+Pleasurable laag:
+<img src="https://user-images.githubusercontent.com/101579892/228293178-229ad3be-4f6c-4a0d-8e31-9b2ab1c1de88.jpg" width="300">
+
+
 Na het schetsen heb ik een idee uitgewerkt in Figma:
 
 
