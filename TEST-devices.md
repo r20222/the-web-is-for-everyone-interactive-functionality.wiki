@@ -1,5 +1,6 @@
 ### Huawei p20 lite
 
+DuckDuckGo
 Opent goed, alle knoppen lijken goed te werken alleen heb ik een probleem als ik de links en rechts buttons heb gebruikt dat ik daarna niet meer het formulier button kan gebruiken, het formulier komt dan niet meer tevoorschijn.
 
 ### Ipod touch
