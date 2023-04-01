@@ -103,4 +103,11 @@ server.get('/', (request, response) => {
 
 
 ## Integreren
+
+Omdat ik al mijn 3 gratis online publicaties van cyclic had gebruikt moest ik er eentje wissen. Dus nu staat deze opdracht ook online met een livelink.
+
+[dull-pear-swallow-coat.cyclic.app](https://dull-pear-swallow-coat.cyclic.app/)
+
 ## Testen
+
+Ik heb mijn website getest op allemaal oude apparaten. Bekijk [TEST devices](https://github.com/r20222/the-web-is-for-everyone-interactive-functionality/wiki/TEST-devices)
