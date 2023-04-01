@@ -103,6 +103,60 @@ server.get('/', (request, response) => {
 
 ### POST
 
+Het maken van 'post' vond ik heel erg moeilijk, ik heb hier heel lang mee zitten werken om het goed te laten functioneren. Het was belangrijk om eerst goed de API te bestuderen om daar uit op te maken welke gegevens er gevraagd worden.
+![image](https://user-images.githubusercontent.com/101579892/229313022-8e02c2b0-722a-4aa2-bb8d-ce70bc3364d8.png)
+
+Dit betekend dat we deze gegevens mee moeten sturen met post. Als er een van deze gegevens mist krijg je een error. 
+De volgende code heb ik in mijn index.js staan met post:
+
+```JS
+server.post('/', function (req, res, next) {
+  const baseurl = "https://api.vinimini.fdnd.nl/api/v1/"
+  const url = `${baseurl}`
+  req.body.afgerond = false
+  req.body.persoonId = 'clemozv3c3eod0bunahh71sx7'
+  req.body.datum = req.body.datum + ':00Z';
+  req.body.herinnering = [req.body.herinnering + ':00Z']
+  console.log(req.body)
+  postJson(url + '/notities', req.body).then((data) => {
+    console.log(JSON.stringify(data))
+    let newNotitie = { ... req.body }
+
+    if (data.success) {
+      res.redirect('/new') 
+      // TODO: squad meegeven, message meegeven
+      // TODO: Toast meegeven aan de homepagina
+    } else {
+      const errormessage = `${data.message}: Mogelijk komt dit door de slug die al bestaat.`
+      const newdata = { error: errormessage, values: newData }
+      
+      res.render('index', newdata)
+    }
+  })
+})
+```
+
+Deze code heb ik gekopieerd van de docent en van een klasgenoot die post al werkend had staan. In deze code kan je zien dat 
+`req.body.afgerond = false
+ req.body.persoonId = 'clemozv3c3eod0bunahh71sx7'
+ req.body.datum = req.body.datum + ':00Z';
+ req.body.herinnering = [req.body.herinnering + ':00Z']` automatisch wordt meegestuurd.
+
+Wat ik niet goed had gedaan is dat ik in het formulier vergeten was namen te geven aan de verschillende formulier onderdelen. Hieronder een formulier voorbeeld met `name`:
+
+```EJS
+        <label for="titel">titel<span>(verplicht)</span></label>
+        <input name="titel" id="titel" type="text" required>
+```
+
+
+
+
+(verdere uitleg)
+
+
+
+
 ### JavaScript disabled
 
 We hebben op school een les gehad over dat er ook mensen zijn die hun JavaScript uitgeschakeld hebben. Helaas kwam deze les voor mij iets te laat omdat ik al allemaal JavaScript in mijn website had verwerkt. Maar ondanks dat heb ik toch nog een mooie website weten te maken voor als de JavaScript niet zou werken. Ik heb dan namelijk ipv de notitie carrousel gewoon alle notities onder elkaar staan en dan helemaal onderaan het formulier waar je notities kan invullen en opsturen. Omdat het nogal veel scrollen is heb ik ook nog 2 buttons toegevoegd waardoor je in een keer naar beneden kan gaan naar het invulformulier, of in een keer naar boven weer kan gaan. Dit heb ik gedaan met de volgende code:
