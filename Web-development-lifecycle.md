@@ -101,6 +101,29 @@ server.get('/', (request, response) => {
   }
 ```
 
+### POST
+
+### JavaScript disabled
+
+We hebben op school een les gehad over dat er ook mensen zijn die hun JavaScript uitgeschakeld hebben. Helaas kwam deze les voor mij iets te laat omdat ik al allemaal JavaScript in mijn website had verwerkt. Maar ondanks dat heb ik toch nog een mooie website weten te maken voor als de JavaScript niet zou werken. Ik heb dan namelijk ipv de notitie carrousel gewoon alle notities onder elkaar staan en dan helemaal onderaan het formulier waar je notities kan invullen en opsturen. Omdat het nogal veel scrollen is heb ik ook nog 2 buttons toegevoegd waardoor je in een keer naar beneden kan gaan naar het invulformulier, of in een keer naar boven weer kan gaan. Dit heb ik gedaan met de volgende code:
+
+```EJS
+<a class="naar-beneden" href="#form">notitie toevoegen</a>
+```
+In deze code heb ik de link een `href="#form"` gegeven. Dit betekend dat je naar het element met het id="form" toegaat. En als je dan aan de html de volgende CSS code geeft gaat dat heel smooth:
+
+```HTML
+html{
+    scroll-behavior: smooth;
+}
+```
+
+Dit is een plaatje van mijn website als de JS disabled is:
+
+<img src="https://user-images.githubusercontent.com/101579892/229312771-ee3da61b-0f94-47c8-b09c-9126c6bf22e9.png" width="300">
+
+
+
 
 ## Integreren
 
