@@ -188,3 +188,9 @@ Omdat ik al mijn 3 gratis online publicaties van cyclic had gebruikt moest ik er
 ## Testen
 
 Ik heb mijn website getest op allemaal oude apparaten. Bekijk [TEST devices](https://github.com/r20222/the-web-is-for-everyone-interactive-functionality/wiki/TEST-devices)
+
+### Lighthouse test
+
+Bekijk hieronder de lighthouse test die ik heb gedaan voor accessibility:
+
+![image](https://user-images.githubusercontent.com/101579892/229359292-751e8dbd-95d1-4def-b7dc-82020445ae76.png)
