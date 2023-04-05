@@ -173,9 +173,9 @@ Ik heb de chatgpt om hulp gevraagd om de code beter te begrijpen. En dit is wat 
 
 Een Promise-object vertegenwoordigt de voltooiing of het falen van een asynchrone taak en heeft drie toestanden:
 
-Pending (in afwachting): de initiële toestand, wanneer de taak nog niet is voltooid.
-Fulfilled (voltooid): de toestand waarin de taak is voltooid en het resultaat beschikbaar is.
-Rejected (geweigerd): de toestand waarin de taak is mislukt en er een fout is opgetreden.'
+* Pending (in afwachting): de initiële toestand, wanneer de taak nog niet is voltooid.
+* Fulfilled (voltooid): de toestand waarin de taak is voltooid en het resultaat beschikbaar is.
+* Rejected (geweigerd): de toestand waarin de taak is mislukt en er een fout is opgetreden.'
 
 
 
