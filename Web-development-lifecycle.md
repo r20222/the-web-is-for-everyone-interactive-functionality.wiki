@@ -141,6 +141,7 @@ Deze code heb ik gekopieerd van de docent en van een klasgenoot die post al werk
  req.body.persoonId = 'clemozv3c3eod0bunahh71sx7'
  req.body.datum = req.body.datum + ':00Z';
  req.body.herinnering = [req.body.herinnering + ':00Z']` automatisch wordt meegestuurd.
+De `body` hier is de inhoud van het formulier.
 
 Wat ik niet goed had gedaan is dat ik in het formulier vergeten was namen te geven aan de verschillende formulier onderdelen. Hieronder een formulier voorbeeld met `name`:
 
@@ -149,10 +150,32 @@ Wat ik niet goed had gedaan is dat ik in het formulier vergeten was namen te gev
         <input name="titel" id="titel" type="text" required>
 ```
 
+Onderaan de pagina in mijn JS bestand heb ik het de functie postJson gedefinieerd:
 
+```JS
+  export async function postJson(url, body) {
+    return await fetch(url, {
+      method: 'post',
+      body: JSON.stringify(body),
+      headers: { 'Content-Type': 'application/json' },
+    })
+      .then((response) => response.json())
+      .catch((error) => error)
+  }
+```
 
+Stringify houdt in dat de data naar een `string` word omgezet.
+Fetch is een ingebouwde JavaScript functie. Met fetch kan je gegevens van een server ophalen en verzenden. Met fetch kan je http verzoeken doen.
 
-(verdere uitleg)
+Ik heb de chatgpt om hulp gevraagd om de code beter te begrijpen. En dit is wat ik ervan leer:
+
+'Fetch werkt asynchroon, wat betekent dat de functie een Promise-object retourneert. Je kunt de then() methode gebruiken om de respons te verwerken en de catch() methode gebruiken om eventuele fouten af te handelen. Een Promise-object is een JavaScript-object dat wordt gebruikt om asynchrone operaties te beheren en om te gaan met hun resultaten. Een asynchrone operatie is een taak die niet onmiddellijk wordt uitgevoerd en waarvan de uitvoeringstijd onbekend is, zoals het ophalen van gegevens van een server.
+
+Een Promise-object vertegenwoordigt de voltooiing of het falen van een asynchrone taak en heeft drie toestanden:
+
+Pending (in afwachting): de initiële toestand, wanneer de taak nog niet is voltooid.
+Fulfilled (voltooid): de toestand waarin de taak is voltooid en het resultaat beschikbaar is.
+Rejected (geweigerd): de toestand waarin de taak is mislukt en er een fout is opgetreden.'
 
 
 
