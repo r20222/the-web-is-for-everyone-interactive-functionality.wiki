@@ -199,6 +199,8 @@ Dit is een plaatje van mijn website als de JS disabled is:
 
 <img src="https://user-images.githubusercontent.com/101579892/229312771-ee3da61b-0f94-47c8-b09c-9126c6bf22e9.png" width="300">
 
+Omdat het mij goed gelukt was heb ik andere teamleden ook geholpen om de JavaScript op disabled te zetten:
+![IMG_20230331_110928 3229](https://user-images.githubusercontent.com/101579892/230351072-12204f58-12f2-4c73-ac96-5f6b89649d7f.jpg)
 
 
 
