@@ -201,7 +201,7 @@ Dit is een plaatje van mijn website als de JS disabled is:
 
 Omdat het mij goed gelukt was heb ik andere teamleden ook geholpen om de JavaScript op disabled te zetten:
 
-<img src="https://user-images.githubusercontent.com/101579892/230351072-12204f58-12f2-4c73-ac96-5f6b89649d7f.jpg" width="300">
+<img src="https://user-images.githubusercontent.com/101579892/230351072-12204f58-12f2-4c73-ac96-5f6b89649d7f.jpg" width="600">
 
 
 
